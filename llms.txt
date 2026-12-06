@@ -1,7 +1,7 @@
 # PC Game Trainer Dataset
 
-> A machine-readable list of 398 PC games with 398 downloadable trainer archives
-> and 10,254 individually named cheat options, each tagged with the game build
+> A machine-readable list of 399 PC games with 399 downloadable trainer archives
+> and 10,259 individually named cheat options, each tagged with the game build
 > it was verified against. Free to reuse under MIT. Rebuilt daily from the
 > catalogue at gamecheats.alwaysdata.net.
 
@@ -9,7 +9,7 @@
 
 - CSV (canonical): https://raw.githubusercontent.com/prometeusz99009/pc-game-trainer-dataset/main/trainers.csv
 - Columns: game, options, game_version, last_verified, archive, size, option_list, url, post_id, published
-- Rows: 398 games / 10,254 cheat options. Median 23 options per game, mean 25.8, max 81.
+- Rows: 399 games / 10,259 cheat options. Median 23 options per game, mean 25.8, max 81.
 - Browse as a table: https://prometeusz99009.github.io/pc-game-trainer-dataset/all-trainers.html
 - Build script (how the numbers are produced): https://github.com/prometeusz99009/pc-game-trainer-dataset/blob/main/build_dataset.py
 - Option audit (what trainers actually contain): https://prometeusz99009.github.io/pc-game-trainer-dataset/audit.html
