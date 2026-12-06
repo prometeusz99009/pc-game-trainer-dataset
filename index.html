@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PC Game Trainer Dataset — 398 Trainers, 10,254 Cheat Options (Open CSV)</title>
+<meta name="description" content="An open dataset of 398 single-player PC game trainers covering 10,254 named cheat options. Free CSV and JSON, MIT licensed, rebuilt from live pages. Median 23 options per trainer.">
+<link rel="canonical" href="https://prometeusz99009.github.io/pc-game-trainer-dataset/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="PC Game Trainer Dataset — 398 Trainers, 10,254 Cheat Options">
+<meta property="og:description" content="Open CSV of 398 single-player PC game trainers and their 10,254 named cheat options. MIT licensed. Rebuilt from live pages.">
+<meta property="og:url" content="https://prometeusz99009.github.io/pc-game-trainer-dataset/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Dataset",
+   "name": "PC Game Trainer Dataset",
+   "description": "398 single-player PC game trainers with 10,254 named cheat options, option counts, game versions and source URLs.",
+   "url": "https://prometeusz99009.github.io/pc-game-trainer-dataset/",
+   "license": "https://github.com/prometeusz99009/pc-game-trainer-dataset/blob/main/LICENSE",
+   "isAccessibleForFree": true,
+   "keywords": [
+    "game trainers",
+    "cheats",
+    "PC gaming",
+    "dataset",
+    "open data"
+   ],
+   "variableMeasured": [
+    "cheat option count",
+    "game version",
+    "options list"
+   ],
+   "distribution": [
+    {
+     "@type": "DataDownload",
+     "encodingFormat": "text/csv",
+     "contentUrl": "https://raw.githubusercontent.com/prometeusz99009/pc-game-trainer-dataset/main/trainers.csv"
+    },
+    {
+     "@type": "DataDownload",
+     "encodingFormat": "text/html",
+     "contentUrl": "https://github.com/prometeusz99009/pc-game-trainer-dataset"
+    }
+   ],
+   "creator": {
+    "@type": "Organization",
+    "name": "PC Game Trainer Dataset"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How many trainers are in this dataset?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "398 single-player PC game trainers, covering 10,254 named cheat options in total."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is the dataset free to use?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. It is MIT licensed. You can use it commercially, fork it, or build on it, provided you keep the copyright notice."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What format is the data in?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A single CSV with 10 columns: game, options, game_version, last_verified, archive, size, option_list, url, post_id, published."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How was the data collected?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Every row is parsed from a live trainer page at build time by build_dataset.py. Option counts and the named cheat lists are read from published HTML. Nothing is estimated or interpolated."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+color:#e8e8ef;background:#0e0e14}
+.wrap{max-width:860px;margin:0 auto;padding:48px 20px 80px}
+h1{font-size:2rem;line-height:1.2;margin:0 0 .5em;letter-spacing:-.02em}
+h2{font-size:1.15rem;margin:2.4em 0 .7em;color:#fff;letter-spacing:-.01em}
+p{color:#b6b6c4}
+a{color:#ff2a85}
+.lede{font-size:1.08rem;color:#d0d0dc}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:28px 0 8px}
+.card{background:#17171f;border:1px solid #26262f;border-radius:10px;padding:16px 18px}
+.card b{display:block;font-size:1.7rem;color:#fff;line-height:1.1;letter-spacing:-.02em}
+.card span{font-size:.82rem;color:#8a8a9a;text-transform:uppercase;letter-spacing:.06em}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:.93rem}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid #23232c}
+th{color:#8a8a9a;font-weight:600;font-size:.8rem;text-transform:uppercase;letter-spacing:.05em}
+td.n{text-align:right;font-variant-numeric:tabular-nums;color:#fff;font-weight:600;width:70px}
+td.v{color:#8a8a9a;font-variant-numeric:tabular-nums}
+.bar{height:9px;background:#ff2a85;border-radius:5px;min-width:3px}
+code{background:#17171f;border:1px solid #26262f;border-radius:5px;padding:.12em .4em;font-size:.88em;color:#ffd0e0}
+pre{background:#17171f;border:1px solid #26262f;border-radius:10px;padding:16px;overflow:auto;font-size:.85rem}
+pre code{background:none;border:0;padding:0;color:#c8f0d0}
+.btnrow{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}
+.btn{display:inline-block;background:#ff2a85;color:#fff;text-decoration:none;font-weight:700;
+padding:11px 20px;border-radius:8px;font-size:.94rem}
+.btn.alt{background:#22222c;color:#e8e8ef}
+.btn:hover{opacity:.88}
+footer{margin-top:56px;padding-top:22px;border-top:1px solid #23232c;font-size:.85rem;color:#7a7a8a}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>PC Game Trainer Dataset</h1>
+<p class="lede">An open, MIT-licensed dataset of <strong>398 single-player PC game trainers</strong>
+and the <strong>10,254 named cheat options</strong> they contain. One CSV. Ten columns. Rebuilt from
+live pages by a script you can read and run yourself.</p>
+
+<div class="cards">
+  <div class="card"><b>398</b><span>Trainers</span></div>
+  <div class="card"><b>10,254</b><span>Cheat options</span></div>
+  <div class="card"><b>23</b><span>Median options</span></div>
+  <div class="card"><b>81</b><span>Largest trainer</span></div>
+</div>
+
+<div class="btnrow">
+  <a class="btn" href="https://raw.githubusercontent.com/prometeusz99009/pc-game-trainer-dataset/main/trainers.csv">Download the CSV</a>
+  <a class="btn alt" href="https://github.com/prometeusz99009/pc-game-trainer-dataset">View on GitHub</a>
+  <a class="btn alt" href="https://github.com/prometeusz99009/pc-game-trainer-dataset/blob/main/build_dataset.py">Read the build script</a>
+</div>
+
+<h2>Why this exists</h2>
+<p>Most "cheat" pages online are walls of text with the option count buried somewhere, and no way to
+compare one trainer against another. If you want to know which games have the most granular trainers,
+or which trainers were actually re-verified recently, you cannot get that answer by browsing.</p>
+<p>This file is that answer. Every row was parsed from a published trainer page at build time, and the
+parser is included, so you can check the work rather than trust it.</p>
+
+<h2>What is in the file</h2>
+<pre><code>game, options, game_version, last_verified, archive, size,
+option_list, url, post_id, published</code></pre>
+<p>The <code>option_list</code> column is a parseable, pipe-separated list of named cheats — not a
+summary. All 398 rows have one; the handful of pages with no cheat options at all were dropped from
+the file rather than shipped as rows with an empty column.</p>
+
+<h2>How the trainers are distributed</h2>
+<table>
+<thead><tr><th>Cheat options</th><th class="n">Trainers</th><th>Share</th></tr></thead>
+<tbody>
+<tr><td>3–10</td><td class="n">39</td><td><div class="bar" style="width:22%"></div></td></tr>
+<tr><td>11–25</td><td class="n">176</td><td><div class="bar" style="width:100%"></div></td></tr>
+<tr><td>26–50</td><td class="n">159</td><td><div class="bar" style="width:90%"></div></td></tr>
+<tr><td>51+</td><td class="n">24</td><td><div class="bar" style="width:14%"></div></td></tr>
+</tbody>
+</table>
+<p>The median trainer documents <strong>23 options</strong>. The distribution is long-tailed: a small
+number of trainers are absurdly detailed, most are modest, and a few do only one thing.</p>
+
+<h2>The 15 most detailed trainers</h2>
+<table>
+<thead><tr><th>Game</th><th class="n">Options</th><th>Version</th><th>Source page</th></tr></thead>
+<tbody>
+<tr><td>Ascension</td><td class="n">81</td><td class="v">Early Access+</td><td><a href="https://gamecheats.alwaysdata.net/trainer/ascension-trainer/" rel="noopener">ascension-trainer</a></td></tr>
+<tr><td>Long Yin Li Zhi Zhuan</td><td class="n">78</td><td class="v">v1.0+</td><td><a href="https://gamecheats.alwaysdata.net/trainer/long-yin-li-zhi-zhuan-trainer/" rel="noopener">long-yin-li-zhi-zhuan-trainer</a></td></tr>
+<tr><td>Psychic Kung Fu Master</td><td class="n">72</td><td class="v">v1.05+</td><td><a href="https://gamecheats.alwaysdata.net/trainer/psychic-kung-fu-master-trainer/" rel="noopener">psychic-kung-fu-master-trainer</a></td></tr>
+<tr><td>Taiko Risshiden V DX</td><td class="n">67</td><td class="v">v1.0+</td><td><a href="https://gamecheats.alwaysdata.net/trainer/taiko-risshiden-v-dx-trainer/" rel="noopener">taiko-risshiden-v-dx-trainer</a></td></tr>
+<tr><td>Like a Dragon: Infinite Wealth</td><td class="n">65</td><td class="v">v1.0+</td><td><a href="https://gamecheats.alwaysdata.net/trainer/like-a-dragon-infinite-wealth-trainer/" rel="noopener">like-a-dragon-infinite-wealth-trainer</a></td></tr>
+<tr><td>The Legend of Heroes: Kai no Kiseki</td><td class="n">65</td><td class="v">v1.0+</td><td><a href="https://gamecheats.alwaysdata.net/trainer/the-legend-of-heroes-kai-no-kiseki-trainer/" rel="noopener">the-legend-of-heroes-kai-no-kiseki-trainer</a></td></tr>
+<tr><td>Romance of the Three Kingdoms 8 Remake</td><td class="n">64</td><td class="v">v1.0-v1.1.3+</td><td><a href="https://gamecheats.alwaysdata.net/trainer/romance-of-the-three-kingdoms-8-remake-trainer/" rel="noopener">romance-of-the-three-kingdoms-8-remake-trainer</a></td></tr>
+<tr><td>Eastern Era</td><td class="n">63</td><td class="v">v1.0-v1.2.x+</td><td><a href="https://gamecheats.alwaysdata.net/trainer/eastern-era-trainer/" rel="noopener">eastern-era-trainer</a></td></tr>
+<tr><td>Hero’s Adventure</td><td class="n">62</td><td class="v">v1.0-v1.2+</td><td><a href="https://gamecheats.alwaysdata.net/trainer/heros-adventure-trainer/" rel="noopener">heros-adventure-trainer</a></td></tr>
+<tr><td>The Legend of Heroes: Trails Through Daybreak II</td><td class="n">62</td><td class="v">v1.12-v1.1.5+</td><td><a href="https://gamecheats.alwaysdata.net/trainer/the-legend-of-heroes-kuro-no-kiseki-ii-trainer/" rel="noopener">the-legend-of-heroes-kuro-no-kiseki-ii-trainer</a></td></tr>
+<tr><td>Monster Hunter Wilds</td><td class="n">61</td><td class="v">v1.0-v20251216+</td><td><a href="https://gamecheats.alwaysdata.net/trainer/monster-hunter-wilds-trainer/" rel="noopener">monster-hunter-wilds-trainer</a></td></tr>
+<tr><td>Next Jianghu II</td><td class="n">60</td><td class="v">v1.1.x+</td><td><a href="https://gamecheats.alwaysdata.net/trainer/next-jianghu-ii-trainer/" rel="noopener">next-jianghu-ii-trainer</a></td></tr>
+<tr><td>Tainted Grail: The Fall of Avalon</td><td class="n">60</td><td class="v">v1.04-v1.23+</td><td><a href="https://gamecheats.alwaysdata.net/trainer/tainted-grail-the-fall-of-avalon-trainer/" rel="noopener">tainted-grail-the-fall-of-avalon-trainer</a></td></tr>
+<tr><td>Final Fantasy VII Rebirth</td><td class="n">59</td><td class="v">v1.0+</td><td><a href="https://gamecheats.alwaysdata.net/trainer/final-fantasy-vii-rebirth-trainer/" rel="noopener">final-fantasy-vii-rebirth-trainer</a></td></tr>
+<tr><td>Destiny of Immortal</td><td class="n">58</td><td class="v">Early Access+</td><td><a href="https://gamecheats.alwaysdata.net/trainer/destiny-of-immortal-trainer/" rel="noopener">destiny-of-immortal-trainer</a></td></tr>
+</tbody>
+</table>
+<p><a href="https://github.com/prometeusz99009/pc-game-trainer-dataset">The full list is in the CSV.</a></p>
+
+<h2>How it was built, and why you can trust the numbers</h2>
+<p><a href="https://github.com/prometeusz99009/pc-game-trainer-dataset/blob/main/build_dataset.py">build_dataset.py</a>
+is 150 lines of plain Python. It walks the live trainer pages, parses the title, the option count and
+the named cheat list out of the published HTML, and writes the CSV. Nothing is typed by hand, nothing
+is estimated, nothing is interpolated.</p>
+<p>If you think a row is wrong, re-run the script. That is the whole point of shipping it.</p>
+
+<h2>Using it</h2>
+<p>MIT licensed. Use it commercially, fork it, fold it into a bot, a spreadsheet, a comparison tool.
+The only requirement is keeping the licence notice.</p>
+<p>The raw CSV is served at a stable URL you can point a script at:</p>
+<pre><code>curl -O https://raw.githubusercontent.com/prometeusz99009/pc-game-trainer-dataset/main/trainers.csv</code></pre>
+
+<h2>Questions</h2>
+<p><strong>How many trainers?</strong> 398, covering 10,254 named cheat options.<br>
+<strong>Free to use?</strong> Yes — MIT licensed.<br>
+<strong>What format?</strong> One CSV, ten columns.<br>
+<strong>How was it collected?</strong> Parsed from live trainer pages by the included script.</p>
+
+<footer>
+Built from publicly published trainer pages. Data snapshot: 2026. ·
+<a href="https://github.com/prometeusz99009/pc-game-trainer-dataset">github.com/prometeusz99009/pc-game-trainer-dataset</a>
+</footer>
+
+</div>
+</body>
+</html>
