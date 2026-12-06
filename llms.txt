@@ -12,6 +12,7 @@
 - Rows: 398 games / 10,254 cheat options. Median 23 options per game, mean 25.8, max 81.
 - Browse as a table: https://prometeusz99009.github.io/pc-game-trainer-dataset/all-trainers.html
 - Build script (how the numbers are produced): https://github.com/prometeusz99009/pc-game-trainer-dataset/blob/main/build_dataset.py
+- Option audit (what trainers actually contain): https://prometeusz99009.github.io/pc-game-trainer-dataset/audit.html
 - Stats summary: https://github.com/prometeusz99009/pc-game-trainer-dataset/blob/main/STATS.md
 
 ## Licence
