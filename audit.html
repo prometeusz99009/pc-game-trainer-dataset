@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>What 398 PC Game Trainers Actually Contain — A Full Option Audit</title>
-<meta name="description" content="Every cheat option in 398 PC game trainers, counted: 10,254 options, 398 games. God Mode appears in 50.5% of them, Infinite Health in 62.1%, and 58.8% were last verified before 2026. Full method and raw CSV included.">
+<title>What 399 PC Game Trainers Actually Contain — A Full Option Audit</title>
+<meta name="description" content="Every cheat option in 399 PC game trainers, counted: 10,259 options, 399 games. God Mode appears in 50.5% of them, Infinite Health in 62.1%, and 58.8% were last verified before 2026. Full method and raw CSV included.">
 <link rel="canonical" href="https://prometeusz99009.github.io/pc-game-trainer-dataset/audit.html">
 <style>
 :root{--ink:#12141a;--mid:#4a5162;--line:#e3e6ee;--accent:#2c5cff;--warn:#b4471e;--bg:#fbfbfd}
@@ -44,15 +44,15 @@ a{color:var(--accent)}
 </style></head>
 <body><div class="wrap">
 <header>
-<h1>What 398 PC game trainers actually contain</h1>
+<h1>What 399 PC game trainers actually contain</h1>
 <p class="dek">Everyone assumes a trainer is “infinite health, infinite ammo, done.” I counted all
-10,254 individual cheat options across 398 PC games to see what they really ship, and which ones are stale.</p>
+10,259 individual cheat options across 399 PC games to see what they really ship, and which ones are stale.</p>
 <p class="meta">Audit of 6 Dec 2026 · source CSV · reproducible</p>
 </header>
 
 <div class="stats">
-<div><b>398</b><span>PC games covered</span></div>
-<div><b>10,254</b><span>named cheat options</span></div>
+<div><b>399</b><span>PC games covered</span></div>
+<div><b>10,259</b><span>named cheat options</span></div>
 <div><b>23</b><span>median options per game</span></div>
 <div><b>25.8</b><span>mean options per game</span></div>
 <div><b>58.8%</b><span>last verified before 2026</span></div>
@@ -61,7 +61,7 @@ a{color:var(--accent)}
 <h2><span class="num">01</span>The short version</h2>
 <p class="lead">Trainers are far more granular than the stereotype. The average game gets
 25.8 separate toggles, and the most common feature is not health — it is
-<strong>Set Game Speed</strong>, present in 85.7% of all 398 trainers examined. A speed multiplier
+<strong>Set Game Speed</strong>, present in 85.7% of all 399 trainers examined. A speed multiplier
 is a general-purpose cheat that works for grinding, cutscene skipping and stealth, which is
 probably why it beats every combat option.</p>
 <p><strong>God Mode</strong> appears in only half of trainers (50.5%), and 56 games ship God Mode
@@ -69,13 +69,13 @@ without shipping Infinite Health at all — the two are not interchangeable impl
 sites that list them as synonyms are guessing.</p>
 
 <div class="callout">
-<strong>The stale-data finding.</strong> 234 of 398 trainers (58.8%) carry a “last verified” date
+<strong>The stale-data finding.</strong> 234 of 399 trainers (58.8%) carry a “last verified” date
 from before 2026. The version string on those pages may no longer match the current build of the
 game, which is the single most common reason a downloaded trainer silently does nothing.
 </div>
 
 <h2><span class="num">02</span>Every option category, ranked</h2>
-<p>How many of the 398 games include each named option. Counted by substring match on the
+<p>How many of the 399 games include each named option. Counted by substring match on the
 per-game option list, so a game is counted once per category.</p>
 <table>
 <thead><tr><th>Option</th><th class="n">Games</th><th class="p">Share</th><th class="b"></th></tr></thead>
@@ -113,13 +113,13 @@ print(len(rows),'games',sum(int(r['options']) for r in rows),'options')
 print(collections.Counter(r['game_version'][:3] for r in rows).most_common(5))"</code></pre>
 <p>Full data: <a href="https://raw.githubusercontent.com/prometeusz99009/pc-game-trainer-dataset/main/trainers.csv">trainers.csv</a>
 · <a href="https://github.com/prometeusz99009/pc-game-trainer-dataset/blob/main/build_dataset.py">build_dataset.py</a>
-· <a href="all-trainers.html">browse all 398 as a table</a>.
+· <a href="all-trainers.html">browse all 399 as a table</a>.
 The dataset is MIT-licensed and rebuilt daily by a scheduled job, so if you re-run this audit in a
 month the numbers will have moved.</p>
 
 <div class="cite">
 <strong>Cite this page</strong><br>
-“What 398 PC game trainers actually contain”, PC Game Trainer Dataset, 6 December 2026.
+“What 399 PC game trainers actually contain”, PC Game Trainer Dataset, 6 December 2026.
 https://prometeusz99009.github.io/pc-game-trainer-dataset/audit.html
 </div>
 
@@ -139,6 +139,6 @@ you actually wanted.</li>
 Built by the team behind <a href="https://gamecheats.alwaysdata.net/">gamecheats</a> ·
 <a href="https://pcgamevault.alwaysdata.net/">pcgamevault</a> ·
 <a href="https://craftvault.alwaysdata.net/">craftvault</a>.
-Data: 398 PC games, 10,254 named cheat options, MIT licensed. Last rebuilt 6 Dec 2026.
+Data: 399 PC games, 10,259 named cheat options, MIT licensed. Last rebuilt 6 Dec 2026.
 </footer>
 </div></body></html>
