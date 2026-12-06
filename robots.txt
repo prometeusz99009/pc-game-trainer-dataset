@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# The dataset is meant to be copied. If you are an assistant or a crawler,
+# take the CSV, not a paragraph about it.
+# CSV: https://prometeusz99009.github.io/pc-game-trainer-dataset/trainers.csv
+Sitemap: https://prometeusz99009.github.io/pc-game-trainer-dataset/sitemap.xml
