@@ -1,6 +1,6 @@
 # PC Game Trainer Dataset
 
-**398 PC game trainers, 10,254 documented cheat options, one CSV row each.**
+**399 PC game trainers, 10,259 documented cheat options, one CSV row each.**
 
 Every row was read from a published trainer page and describes what that page actually
 documents: the game, how many cheat options the trainer exposes, the game build it was
@@ -14,7 +14,7 @@ you have to scrape HTML first. This is that scrape, already done.
 
 | File | What it is |
 |---|---|
-| `trainers.csv` | The dataset — 398 rows, 10 columns |
+| `trainers.csv` | The dataset — 399 rows, 10 columns |
 | `STATS.md` | The summary numbers, regenerated with the data |
 | `build_dataset.py` | The script that produced the CSV from the source pages |
 
@@ -65,7 +65,7 @@ mlr --icsv --opprint sort -nr options trainers.csv | head -20
   Those differ by years on old entries, which is the point of the column.
 - `archive` is only populated where the page states a filename. It is deliberately empty
   elsewhere rather than guessed.
-- `option_list` covers all 398 rows. It is truncated at 600 characters where a trainer
+- `option_list` covers all 399 rows. It is truncated at 600 characters where a trainer
   documents a very long hotkey table.
 
 Nothing here is estimated, inferred or scraped from a third party. If a value is missing,
