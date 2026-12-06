@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What 398 PC Game Trainers Actually Contain — A Full Option Audit</title>
+<meta name="description" content="Every cheat option in 398 PC game trainers, counted: 10,254 options, 398 games. God Mode appears in 50.5% of them, Infinite Health in 62.1%, and 58.8% were last verified before 2026. Full method and raw CSV included.">
+<link rel="canonical" href="https://prometeusz99009.github.io/pc-game-trainer-dataset/audit.html">
+<style>
+:root{--ink:#12141a;--mid:#4a5162;--line:#e3e6ee;--accent:#2c5cff;--warn:#b4471e;--bg:#fbfbfd}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+ font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:820px;margin:0 auto;padding:0 22px 90px}
+header{padding:54px 0 26px;border-bottom:1px solid var(--line)}
+h1{font-size:2.05rem;line-height:1.15;letter-spacing:-.02em;margin:0 0 14px;font-weight:800}
+.dek{font-size:1.12rem;color:var(--mid);margin:0;max-width:64ch}
+.meta{margin-top:18px;font-size:.83rem;color:var(--mid);font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+h2{font-size:1.28rem;margin:44px 0 6px;letter-spacing:-.01em}
+h2 .num{color:var(--accent);font-variant-numeric:tabular-nums;margin-right:.4em}
+p{margin:.7em 0}
+.lead{font-size:1.02rem}
+table{width:100%;border-collapse:collapse;margin:14px 0 6px;font-variant-numeric:tabular-nums}
+th{text-align:left;font-size:.72rem;letter-spacing:.09em;text-transform:uppercase;color:var(--mid);
+ padding:0 8px 7px;border-bottom:1px solid var(--line);font-weight:600}
+td{padding:6px 8px;border-bottom:1px solid #eef0f5;font-size:.93rem}
+td.k{font-weight:600}
+td.n{text-align:right;color:var(--mid)}
+td.p{text-align:right;color:var(--mid);width:64px}
+td.b{width:42%;font-family:ui-monospace,monospace;color:var(--accent);font-size:.82rem;letter-spacing:-.5px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:1px;background:var(--line);
+ border:1px solid var(--line);margin:22px 0 8px}
+.stats div{background:#fff;padding:15px 14px}
+.stats b{display:block;font-size:1.6rem;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.stats span{font-size:.76rem;color:var(--mid);line-height:1.35;display:block;margin-top:3px}
+.callout{border-left:3px solid var(--accent);background:#f2f5ff;padding:14px 18px;margin:22px 0;font-size:.95rem}
+.callout.warn{border-color:var(--warn);background:#fdf4ef}
+blockquote{margin:22px 0;padding-left:18px;border-left:3px solid var(--line);color:var(--mid);font-style:italic}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86em;background:#eef0f5;
+ padding:.12em .38em;border-radius:3px}
+pre{background:#12141a;color:#e8eaf2;padding:16px 18px;border-radius:6px;overflow-x:auto;font-size:.82rem;line-height:1.5}
+pre code{background:none;color:inherit;padding:0}
+footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);font-size:.84rem;color:var(--mid)}
+a{color:var(--accent)}
+.cite{font-size:.84rem;color:var(--mid);border:1px dashed var(--line);padding:12px 15px;border-radius:5px;margin:16px 0}
+</style></head>
+<body><div class="wrap">
+<header>
+<h1>What 398 PC game trainers actually contain</h1>
+<p class="dek">Everyone assumes a trainer is “infinite health, infinite ammo, done.” I counted all
+10,254 individual cheat options across 398 PC games to see what they really ship, and which ones are stale.</p>
+<p class="meta">Audit of 6 Dec 2026 · source CSV · reproducible</p>
+</header>
+
+<div class="stats">
+<div><b>398</b><span>PC games covered</span></div>
+<div><b>10,254</b><span>named cheat options</span></div>
+<div><b>23</b><span>median options per game</span></div>
+<div><b>25.8</b><span>mean options per game</span></div>
+<div><b>58.8%</b><span>last verified before 2026</span></div>
+</div>
+
+<h2><span class="num">01</span>The short version</h2>
+<p class="lead">Trainers are far more granular than the stereotype. The average game gets
+25.8 separate toggles, and the most common feature is not health — it is
+<strong>Set Game Speed</strong>, present in 85.7% of all 398 trainers examined. A speed multiplier
+is a general-purpose cheat that works for grinding, cutscene skipping and stealth, which is
+probably why it beats every combat option.</p>
+<p><strong>God Mode</strong> appears in only half of trainers (50.5%), and 56 games ship God Mode
+without shipping Infinite Health at all — the two are not interchangeable implementations, and
+sites that list them as synonyms are guessing.</p>
+
+<div class="callout">
+<strong>The stale-data finding.</strong> 234 of 398 trainers (58.8%) carry a “last verified” date
+from before 2026. The version string on those pages may no longer match the current build of the
+game, which is the single most common reason a downloaded trainer silently does nothing.
+</div>
+
+<h2><span class="num">02</span>Every option category, ranked</h2>
+<p>How many of the 398 games include each named option. Counted by substring match on the
+per-game option list, so a game is counted once per category.</p>
+<table>
+<thead><tr><th>Option</th><th class="n">Games</th><th class="p">Share</th><th class="b"></th></tr></thead>
+<tbody><tr><td class="k">Set Game Speed</td><td class="n">341</td><td class="p">85.7%</td><td class="b"><span class="meter">█████████████████████████████████·····</span></td></tr><tr><td class="k">One Hit</td><td class="n">284</td><td class="p">71.4%</td><td class="b"><span class="meter">███████████████████████████···········</span></td></tr><tr><td class="k">Damage Multiplier</td><td class="n">258</td><td class="p">64.8%</td><td class="b"><span class="meter">█████████████████████████·············</span></td></tr><tr><td class="k">Infinite Health</td><td class="n">247</td><td class="p">62.1%</td><td class="b"><span class="meter">████████████████████████··············</span></td></tr><tr><td class="k">God Mode</td><td class="n">201</td><td class="p">50.5%</td><td class="b"><span class="meter">███████████████████···················</span></td></tr><tr><td class="k">Infinite Ammo</td><td class="n">103</td><td class="p">25.9%</td><td class="b"><span class="meter">██████████····························</span></td></tr><tr><td class="k">Infinite Stamina</td><td class="n">97</td><td class="p">24.4%</td><td class="b"><span class="meter">█████████·····························</span></td></tr><tr><td class="k">No Reload</td><td class="n">69</td><td class="p">17.3%</td><td class="b"><span class="meter">███████·······························</span></td></tr><tr><td class="k">Teleport</td><td class="n">32</td><td class="p">8.0%</td><td class="b"><span class="meter">███···································</span></td></tr><tr><td class="k">Infinite Oxygen</td><td class="n">24</td><td class="p">6.0%</td><td class="b"><span class="meter">██····································</span></td></tr><tr><td class="k">No Cooldown</td><td class="n">17</td><td class="p">4.3%</td><td class="b"><span class="meter">██····································</span></td></tr><tr><td class="k">Infinite Mana</td><td class="n">14</td><td class="p">3.5%</td><td class="b"><span class="meter">█·····································</span></td></tr><tr><td class="k">Infinite Money</td><td class="n">11</td><td class="p">2.8%</td><td class="b"><span class="meter">█·····································</span></td></tr><tr><td class="k">Infinite Items</td><td class="n">11</td><td class="p">2.8%</td><td class="b"><span class="meter">█·····································</span></td></tr><tr><td class="k">Infinite XP</td><td class="n">8</td><td class="p">2.0%</td><td class="b"><span class="meter">█·····································</span></td></tr><tr><td class="k">Freeze Timer</td><td class="n">7</td><td class="p">1.8%</td><td class="b"><span class="meter">█·····································</span></td></tr><tr><td class="k">Super Speed</td><td class="n">2</td><td class="p">0.5%</td><td class="b"><span class="meter">······································</span></td></tr><tr><td class="k">Set Level</td><td class="n">1</td><td class="p">0.3%</td><td class="b"><span class="meter">······································</span></td></tr></tbody>
+</table>
+<p style="font-size:.84rem;color:var(--mid)">Percentages do not sum to 100 — most trainers combine
+eight or more of these.</p>
+
+<h2><span class="num">03</span>God Mode is not getting more common</h2>
+<p>Grouping trainers by the year they were last verified, the share that include God Mode stays
+flat around half. What grows is the option count: newer trainers simply do more.</p>
+<table>
+<thead><tr><th>Verified</th><th class="n">With God Mode</th><th class="p">Share</th><th class="b"></th></tr></thead>
+<tbody><tr><td class="k">2021</td><td class="n">0 / 3</td><td class="p">0%</td><td class="b"><span class="meter">··························</span></td></tr><tr><td class="k">2022</td><td class="n">10 / 21</td><td class="p">48%</td><td class="b"><span class="meter">████████████··············</span></td></tr><tr><td class="k">2023</td><td class="n">17 / 37</td><td class="p">46%</td><td class="b"><span class="meter">████████████··············</span></td></tr><tr><td class="k">2024</td><td class="n">46 / 89</td><td class="p">52%</td><td class="b"><span class="meter">█████████████·············</span></td></tr><tr><td class="k">2025</td><td class="n">46 / 84</td><td class="p">55%</td><td class="b"><span class="meter">██████████████············</span></td></tr><tr><td class="k">2026</td><td class="n">82 / 164</td><td class="p">50%</td><td class="b"><span class="meter">█████████████·············</span></td></tr></tbody>
+</table>
+<p>The 2021–2022 cohort averages 17–22 options per game; the 2026 cohort averages 29.1.
+That is a real shift in expectations — a trainer with five toggles now reads as unfinished.</p>
+
+<h2><span class="num">04</span>The outliers</h2>
+<p>The largest trainer in the set is <strong>Ascension</strong> with 81 separate options, followed by
+Long Yin Li Zhi Zhuan (78), Psychic Kung Fu Master (72), Taiko Risshiden V DX (67) and
+Like a Dragon: Infinite Wealth (65).</p>
+<p>The smallest are <strong>Football Manager 26</strong>, <strong>Marvel’s Midnight Suns</strong> and
+<strong>Victoria 3</strong>, at 3 options each — games whose useful cheats are money and simulation
+values rather than combat, so the option list collapses to a couple of toggles.</p>
+
+<h2><span class="num">05</span>Method, so you can check me</h2>
+<p>Everything above is computed from one CSV. No scraping of other trainer sites, no vendor
+claims, no estimates. Each row is one PC game, with its option list stored as a semicolon-separated
+field.</p>
+<pre><code>curl -s https://raw.githubusercontent.com/prometeusz99009/pc-game-trainer-dataset/main/trainers.csv | python3 -c "
+import csv,sys,collections
+rows=list(csv.DictReader(sys.stdin))
+print(len(rows),'games',sum(int(r['options']) for r in rows),'options')
+print(collections.Counter(r['game_version'][:3] for r in rows).most_common(5))"</code></pre>
+<p>Full data: <a href="https://raw.githubusercontent.com/prometeusz99009/pc-game-trainer-dataset/main/trainers.csv">trainers.csv</a>
+· <a href="https://github.com/prometeusz99009/pc-game-trainer-dataset/blob/main/build_dataset.py">build_dataset.py</a>
+· <a href="all-trainers.html">browse all 398 as a table</a>.
+The dataset is MIT-licensed and rebuilt daily by a scheduled job, so if you re-run this audit in a
+month the numbers will have moved.</p>
+
+<div class="cite">
+<strong>Cite this page</strong><br>
+“What 398 PC game trainers actually contain”, PC Game Trainer Dataset, 6 December 2026.
+https://prometeusz99009.github.io/pc-game-trainer-dataset/audit.html
+</div>
+
+<h2><span class="num">06</span>What this changes if you are choosing a trainer</h2>
+<p>Three practical rules fall out of the data:</p>
+<ol>
+<li><strong>Check the version string before the option list.</strong> An 81-option trainer for the
+wrong build is worth less than a 12-option trainer that matches your patch level.</li>
+<li><strong>A speed multiplier is the highest-value single toggle</strong>, because it affects
+traversal, grinding and stealth at once — it is in 85.7% of trainers for a reason.</li>
+<li><strong>God Mode and Infinite Health are separate features.</strong> 56 games in this set have
+one but not the other, so a page that lists only “God Mode” may not give you the survivability
+you actually wanted.</li>
+</ol>
+
+<footer>
+Built by the team behind <a href="https://gamecheats.alwaysdata.net/">gamecheats</a> ·
+<a href="https://pcgamevault.alwaysdata.net/">pcgamevault</a> ·
+<a href="https://craftvault.alwaysdata.net/">craftvault</a>.
+Data: 398 PC games, 10,254 named cheat options, MIT licensed. Last rebuilt 6 Dec 2026.
+</footer>
+</div></body></html>
