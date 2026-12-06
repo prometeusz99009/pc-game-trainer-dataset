@@ -6,7 +6,11 @@ the option count, the game version the trainer targets, the last-verified
 date and the archive filename. This turns 409 pages into one CSV so scripts,
 spreadsheets and consoles can query them without scraping HTML.
 
-Output: /home/user/dataset/trainers.csv  (+ a JSON copy and a README)
+Output: trainers.csv and trainers.json, written next to this script.
+Runs on a plain Python 3 with curl available - no third-party packages.
+
+Refreshed automatically by .github/workflows/refresh.yml (daily cron), so the
+CSV in this repo is never more than a day behind the live pages.
 """
 import csv
 import json
@@ -15,8 +19,10 @@ import subprocess
 import sys
 import time
 
+import os
+
 SITE = 'https://gamecheats.alwaysdata.net'
-OUT = '/home/user/dataset'
+OUT = os.path.dirname(os.path.abspath(__file__))
 
 
 def fetch_all():
