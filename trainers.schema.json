@@ -1,0 +1,47 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://prometeusz99009.github.io/pc-game-trainer-dataset/trainers.schema.json",
+ "title": "PC Game Trainer Dataset",
+ "description": "399 single-player PC game trainers, each with the build it was verified against. Derived from the public trainer pages at gamecheats.alwaysdata.net. MIT licensed.",
+ "type": "object",
+ "required": ["meta", "trainers"],
+ "properties": {
+  "meta": {
+   "type": "object",
+   "required": ["dataset", "version", "generated", "rows"],
+   "properties": {
+    "dataset": {"const": "PC Game Trainer Dataset"},
+    "version": {"type": "integer"},
+    "generated": {"type": "string", "format": "date"},
+    "rows": {"type": "integer", "minimum": 1},
+    "source": {"type": "string", "format": "uri"},
+    "licence": {"type": "string"},
+    "fields_note": {"type": "string"},
+    "docs": {"type": "string", "format": "uri"}
+   }
+  },
+  "trainers": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": ["game", "url", "game_version", "last_verified"],
+    "properties": {
+     "game": {"type": "string", "description": "Game title as printed on the source page."},
+     "options": {"type": ["integer", "null"], "description": "Count of named cheat options documented on the page."},
+     "game_version": {"type": "string", "description": "Build range the trainer supports, exactly as the page states it."},
+     "last_verified": {"type": ["string", "null"], "description": "Date the trainer was confirmed working (YYYY.MM.DD). Not the publish date."},
+     "archive": {"type": ["string", "null"], "description": "Archive filename, when the page states one. Never guessed."},
+     "size": {"type": ["string", "null"]},
+     "option_list": {"type": ["string", "null"], "description": "Semicolon-separated cheat names, truncated at 600 characters."},
+     "url": {"type": "string", "format": "uri"},
+     "post_id": {"type": ["integer", "null"]},
+     "published": {"type": ["string", "null"]},
+     "steam_appid": {"type": ["integer", "null"], "description": "Steam app id, resolved by exact normalised name match. Null when unmatched."},
+     "last_announcement": {"type": ["string", "null"], "description": "Date of that app's most recent Steam announcement."},
+     "announcement_title": {"type": ["string", "null"], "description": "Title of that announcement, so the date is checkable."},
+     "days_behind": {"type": ["integer", "null"], "description": "last_announcement minus last_verified in days. Negative when the trainer was verified after the announcement. Null without a Steam match."}
+    }
+   }
+  }
+ }
+}
