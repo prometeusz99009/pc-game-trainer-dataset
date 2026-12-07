@@ -15,6 +15,8 @@ you have to scrape HTML first. This is that scrape, already done.
 | File | What it is |
 |---|---|
 | `trainers.csv` | The dataset — 399 rows, 13 columns |
+| `trainers.json` | The same data as JSON, plus `days_behind`, with a `trainers.schema.json` |
+| `freshness.json` | The 90 trainers whose page shows a "behind the game" notice, with a schema |
 | `STATS.md` | The summary numbers, regenerated with the data |
 | `build_dataset.py` | The script that produced the CSV from the source pages |
 | `freshness.html` | Which trainers are behind a game patch, measured against Steam announcements |
