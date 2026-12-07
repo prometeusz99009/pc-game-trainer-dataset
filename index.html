@@ -42,6 +42,17 @@
     },
     {
      "@type": "DataDownload",
+     "encodingFormat": "application/json",
+     "contentUrl": "https://raw.githubusercontent.com/prometeusz99009/pc-game-trainer-dataset/main/trainers.json"
+    },
+    {
+     "@type": "DataDownload",
+     "encodingFormat": "application/json",
+     "name": "Trainers behind a game patch",
+     "contentUrl": "https://raw.githubusercontent.com/prometeusz99009/pc-game-trainer-dataset/main/freshness.json"
+    },
+    {
+     "@type": "DataDownload",
      "encodingFormat": "text/html",
      "contentUrl": "https://github.com/prometeusz99009/pc-game-trainer-dataset"
     }
@@ -139,6 +150,7 @@ live pages by a script you can read and run yourself.</p>
 
 <div class="btnrow">
   <a class="btn" href="https://raw.githubusercontent.com/prometeusz99009/pc-game-trainer-dataset/main/trainers.csv">Download the CSV</a>
+  <a class="btn" href="https://raw.githubusercontent.com/prometeusz99009/pc-game-trainer-dataset/main/trainers.json" class="btn alt">Download the JSON</a>
   <a class="btn alt" href="https://github.com/prometeusz99009/pc-game-trainer-dataset">View on GitHub</a>
   <a class="btn alt" href="https://github.com/prometeusz99009/pc-game-trainer-dataset/blob/main/build_dataset.py">Read the build script</a>
 </div>
@@ -204,7 +216,8 @@ is estimated, nothing is interpolated.</p>
 <p>MIT licensed. Use it commercially, fork it, fold it into a bot, a spreadsheet, a comparison tool.
 The only requirement is keeping the licence notice.</p>
 <p>The raw CSV is served at a stable URL you can point a script at:</p>
-<pre><code>curl -O https://raw.githubusercontent.com/prometeusz99009/pc-game-trainer-dataset/main/trainers.csv</code></pre>
+<pre><code>curl -O https://raw.githubusercontent.com/prometeusz99009/pc-game-trainer-dataset/main/trainers.csv
+curl -O https://raw.githubusercontent.com/prometeusz99009/pc-game-trainer-dataset/main/trainers.json   # same data, days_behind included</code></pre>
 
 <h2>Questions</h2>
 <p><strong>How many trainers?</strong> 399, covering 10,259 named cheat options.<br>
