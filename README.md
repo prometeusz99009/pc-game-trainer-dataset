@@ -32,6 +32,9 @@ you have to scrape HTML first. This is that scrape, already done.
 | `url` | URL | source page |
 | `post_id` | int | WordPress post id |
 | `published` | date `YYYY-MM-DD` | `2026-11-11` |
+| `steam_appid` | Steam app id, resolved by exact name match (empty when unmatched) |
+| `last_announcement` | Date of that app's most recent Steam announcement (ISO) |
+| `announcement_title` | Title of that announcement, so the date is checkable |
 
 Rows are sorted by game title. Missing values are empty, never `NULL` or `-1`.
 
