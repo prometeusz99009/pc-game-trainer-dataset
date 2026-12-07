@@ -13,6 +13,7 @@
 - Browse as a table: https://prometeusz99009.github.io/pc-game-trainer-dataset/all-trainers.html
 - Build script (how the numbers are produced): https://github.com/prometeusz99009/pc-game-trainer-dataset/blob/main/build_dataset.py
 - Option audit (what trainers actually contain): https://prometeusz99009.github.io/pc-game-trainer-dataset/audit.html
+- Trainer freshness audit (which are behind a patch): https://prometeusz99009.github.io/pc-game-trainer-dataset/freshness.html
 - Stats summary: https://github.com/prometeusz99009/pc-game-trainer-dataset/blob/main/STATS.md
 
 ## Licence
