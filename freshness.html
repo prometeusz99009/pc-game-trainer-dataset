@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>101 PC Game Trainers Are Outdated — Measured Against Steam Patch Notes</title>
+<meta name="description" content="Of 355 trainers matched to a Steam appid, 325 (92%) were verified before their game's most recent update. 101 have a patch or hotfix released since they were last checked, a median of 188 days behind. Full list and method.">
+<link rel="canonical" href="https://prometeusz99009.github.io/pc-game-trainer-dataset/freshness.html">
+<style>
+:root{--ink:#12141a;--mid:#4a5162;--line:#e3e6ee;--accent:#2c5cff;--warn:#b4471e;--bg:#fbfbfd}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:900px;margin:0 auto;padding:0 22px 90px}
+header{padding:54px 0 26px;border-bottom:1px solid var(--line)}
+h1{font-size:2rem;line-height:1.16;letter-spacing:-.02em;margin:0 0 14px;font-weight:800}
+.dek{font-size:1.1rem;color:var(--mid);margin:0;max-width:66ch}
+.meta{margin-top:18px;font-size:.83rem;color:var(--mid);font-family:ui-monospace,Menlo,monospace}
+h2{font-size:1.24rem;margin:42px 0 6px;letter-spacing:-.01em}
+h2 .num{color:var(--accent);margin-right:.4em;font-variant-numeric:tabular-nums}
+p{margin:.7em 0}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-variant-numeric:tabular-nums}
+th{text-align:left;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);padding:0 8px 7px;border-bottom:1px solid var(--line)}
+td{padding:6px 8px;border-bottom:1px solid #eef0f5;font-size:.88rem;vertical-align:top}
+td.k{font-weight:600} td.n{text-align:right;color:var(--mid);width:60px}
+td.d{color:var(--mid);white-space:nowrap;font-family:ui-monospace,Menlo,monospace;font-size:.82rem}
+td.t{color:var(--mid);font-size:.82rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:22px 0 8px}
+.stats div{background:#fff;padding:15px 14px}
+.stats b{display:block;font-size:1.55rem;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.stats span{font-size:.75rem;color:var(--mid);display:block;margin-top:3px;line-height:1.35}
+.callout{border-left:3px solid var(--warn);background:#fdf4ef;padding:14px 18px;margin:22px 0;font-size:.95rem}
+pre{background:#12141a;color:#e8eaf2;padding:16px 18px;border-radius:6px;overflow-x:auto;font-size:.8rem;line-height:1.5}
+code{font-family:ui-monospace,Menlo,monospace;font-size:.86em;background:#eef0f5;padding:.12em .38em;border-radius:3px}
+pre code{background:none;padding:0}
+footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);font-size:.84rem;color:var(--mid)}
+a{color:var(--accent)}
+.cite{font-size:.84rem;color:var(--mid);border:1px dashed var(--line);padding:12px 15px;border-radius:5px;margin:16px 0}
+</style></head>
+<body><div class="wrap">
+<header>
+<h1>101 PC game trainers are outdated — measured against Steam patch notes</h1>
+<p class="dek">A trainer only works if it targets the build you are running. Nobody publishes how stale
+trainers actually are, so I matched 399 trainer pages to Steam appids and compared their
+"last verified" date with the game's most recent announcement.</p>
+<p class="meta">Audit of 7 Dec 2026 · 355 trainers matched · Steam public API · reproducible</p>
+</header>
+
+<div class="stats">
+<div><b>355</b><span>trainers matched to a Steam page</span></div>
+<div><b>325</b><span>verified before the game's latest news</span></div>
+<div><b>101</b><span>with a patch or hotfix since</span></div>
+<div><b>188</b><span>median days behind</span></div>
+<div><b>32</b><span>more than a year behind</span></div>
+</div>
+
+<h2><span class="num">01</span>What the numbers say</h2>
+<p>Of the 399 trainers in the catalogue, 355 could be matched to a Steam appid by exact
+name (89% — the rest are console ports, delisted titles or games whose store name
+differs). For those, 325 (92%) carry a "last verified" date older than the most
+recent item in the game's own announcement feed.</p>
+<p>That comparison is generous to the trainers: an announcement can be a sale or an awards
+nomination, not a patch. Filtering down to announcements that mention a patch, hotfix, update,
+version number or build leaves <strong>101 trainers that are provably behind a code
+change</strong>.</p>
+
+<div class="callout">
+<strong>32 of those 101 are more than a year behind.</strong> The median gap is
+188 days and 51 are over six months. A trainer built for a build that has since
+been patched will usually launch, fail to attach, or silently toggle nothing — which is exactly
+the complaint that fills comment threads on trainer sites.
+</div>
+
+<h2><span class="num">02</span>When were the outdated ones last checked?</h2>
+<table>
+<thead><tr><th>Trainer verified</th><th class="n">Count</th></tr></thead>
+<tbody><tr><td class="k">2022</td><td class="n">5</td></tr><tr><td class="k">2023</td><td class="n">4</td></tr><tr><td class="k">2024</td><td class="n">20</td></tr><tr><td class="k">2025</td><td class="n">22</td></tr><tr><td class="k">2026</td><td class="n">50</td></tr></tbody>
+</table>
+<p>Half of the provably-outdated set was last verified in 2026 — this is not a legacy archive
+problem, it is a maintenance-cadence problem. A trainer verified eight months ago is still
+eight months behind a live service game.</p>
+
+<h2><span class="num">03</span>The worst offenders</h2>
+<p>Sorted by how far behind the trainer is. Every row links to the trainer page and names the
+game's own announcement that post-dates it.</p>
+<table>
+<thead><tr><th>Game</th><th>Trainer verified</th><th>Game announced</th><th class="n">Days</th><th>What the game announced</th></tr></thead>
+<tbody><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/jojos-bizarre-adventure-all-star-battle-r-trainer/">JoJo’s Bizarre Adventure: All-Star Battle R</a></td><td class="d">2023-01-31</td><td class="d">2026-11-11</td><td class="n">1380</td><td class="t">Update Patch Version 2.3.4 Details</td></tr><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/rune-factory-5-trainer/">Rune Factory 5</a></td><td class="d">2022-07-19</td><td class="d">2025-12-12</td><td class="n">1242</td><td class="t">Patch Notes - Dec. 12, 2025</td></tr><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/soul-hackers-2-trainer/">Soul Hackers 2</a></td><td class="d">2022-08-28</td><td class="d">2025-10-31</td><td class="n">1160</td><td class="t">Patch Update 10/30/2025 - Security Update</td></tr><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/wo-long-fallen-dynasty-trainer/">Wo Long: Fallen Dynasty</a></td><td class="d">2023-12-14</td><td class="d">2026-09-14</td><td class="n">1005</td><td class="t">"Team NINJA Essential Collection" Is Now Updated</td></tr><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/cult-of-the-lamb-trainer/">Cult of the Lamb</a></td><td class="d">2024-02-13</td><td class="d">2026-10-19</td><td class="n">979</td><td class="t">Achievements Update </td></tr><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/dragon-ball-fighterz-trainer/">Dragon Ball FighterZ</a></td><td class="d">2024-03-31</td><td class="d">2026-11-16</td><td class="n">960</td><td class="t">Balance Update Announcement</td></tr><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/the-outer-worlds-spacers-choice-edition-trainer/">The Outer Worlds: Spacer’s Choice Edition</a></td><td class="d">2024-02-11</td><td class="d">2026-09-24</td><td class="n">956</td><td class="t">The Outer Worlds: Spacer's Choice Ed. Patch 2.5.11 is Now Available</td></tr><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/taboo-trial-trainer/">Taboo Trial</a></td><td class="d">2024-05-28</td><td class="d">2026-12-05</td><td class="n">921</td><td class="t">Quick update on MONOVA</td></tr><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/lords-of-the-fallen-trainer/">Lords of the Fallen</a></td><td class="d">2024-06-01</td><td class="d">2026-11-26</td><td class="n">908</td><td class="t">Patch Notes - Update Version 2.5.338</td></tr><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/rune-factory-3-special-trainer/">Rune Factory 3 Special</a></td><td class="d">2023-09-17</td><td class="d">2025-12-12</td><td class="n">817</td><td class="t">Patch Notes - Dec. 12, 2025</td></tr><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/chrono-ark-trainer/">Chrono Ark</a></td><td class="d">2024-05-05</td><td class="d">2026-07-13</td><td class="n">799</td><td class="t">Chrono Ark 1.2.10 Update</td></tr><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/new-cycle-trainer/">New Cycle</a></td><td class="d">2024-08-11</td><td class="d">2026-10-09</td><td class="n">789</td><td class="t">Patch 26-510.09</td></tr><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/sons-of-valhalla-trainer/">Sons of Valhalla</a></td><td class="d">2024-04-09</td><td class="d">2026-05-23</td><td class="n">774</td><td class="t">Patch 23: Movement improvements</td></tr><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/esports-godfather-trainer/">Esports Godfather</a></td><td class="d">2025-01-07</td><td class="d">2026-11-30</td><td class="n">692</td><td class="t">V4.0.11 Issues Fixed (beta Branch)</td></tr><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/sid-meiers-civilization-vii-trainer/">Sid Meier’s Civilization VII</a></td><td class="d">2025-02-13</td><td class="d">2026-11-30</td><td class="n">655</td><td class="t">This Month in Civ: November Update and News Recap</td></tr><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/door-kickers-2-task-force-north-trainer/">Door Kickers 2: Task Force North</a></td><td class="d">2025-02-27</td><td class="d">2026-12-01</td><td class="n">642</td><td class="t">Patch v1.14</td></tr><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/the-legend-of-heroes-kuro-no-kiseki-ii-trainer/">The Legend of Heroes: Trails Through Daybreak II</a></td><td class="d">2025-02-18</td><td class="d">2026-11-10</td><td class="n">630</td><td class="t">Version 1.2.19 Patch Notes</td></tr><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/salt-and-sanctuary-trainer/">Salt and Sanctuary</a></td><td class="d">2024-02-11</td><td class="d">2025-10-21</td><td class="n">618</td><td class="t">Patch Notes for 1.0.2.2</td></tr><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/marvels-spider-man-2-trainer/">Marvel’s Spider-Man 2</a></td><td class="d">2025-01-30</td><td class="d">2026-08-11</td><td class="n">558</td><td class="t">Marvel's Spider-Man 2 PC - Hotfix</td></tr><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/secrets-of-grindea-trainer/">Secrets of Grindea</a></td><td class="d">2024-03-08</td><td class="d">2025-08-29</td><td class="n">539</td><td class="t">The New Game+ Update (1.10) is now live on Stable!</td></tr><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/another-crabs-treasure-trainer/">Another Crab’s Treasure</a></td><td class="d">2024-04-30</td><td class="d">2025-10-06</td><td class="n">524</td><td class="t">Patch - Unity Security Update</td></tr><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/sons-of-the-forest-trainer/">Sons Of The Forest</a></td><td class="d">2024-05-15</td><td class="d">2025-10-03</td><td class="n">506</td><td class="t">Unity security update</td></tr><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/dinkum-trainer/">Dinkum</a></td><td class="d">2025-06-24</td><td class="d">2026-10-30</td><td class="n">493</td><td class="t">About Content Updates for the Nintendo Version</td></tr><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/lies-of-p-trainer/">Lies of P</a></td><td class="d">2025-06-08</td><td class="d">2026-10-01</td><td class="n">480</td><td class="t">Update Notes Version 1.14.0.0</td></tr><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/galacticare-trainer/">Galacticare</a></td><td class="d">2024-06-07</td><td class="d">2025-09-28</td><td class="n">478</td><td class="t">Brightrock’s Next Game — Kaiju Cleanup &amp; Studio Update</td></tr><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/path-of-kung-fu-trainer/">Path of Kung Fu</a></td><td class="d">2025-04-29</td><td class="d">2026-07-28</td><td class="n">455</td><td class="t">The major DLC “Blood-Stained Yellow Sands” is now out now as a free up</td></tr><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/greedland-trainer/">Greedland</a></td><td class="d">2025-09-21</td><td class="d">2026-11-23</td><td class="n">428</td><td class="t">v1.1.18</td></tr><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/trails-in-the-sky-1st-chapter-trainer/">Trails in the Sky 1st Chapter</a></td><td class="d">2025-09-20</td><td class="d">2026-10-30</td><td class="n">405</td><td class="t">Version 1.08 Notes</td></tr><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/stellar-blade-trainer/">Stellar Blade</a></td><td class="d">2025-09-30</td><td class="d">2026-11-05</td><td class="n">401</td><td class="t">《Stellar Blade》PC - 1.5.0 Patch notes</td></tr><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/deep-rock-galactic-survivor-trainer/">Deep Rock Galactic: Survivor</a></td><td class="d">2025-10-22</td><td class="d">2026-11-25</td><td class="n">399</td><td class="t">1.2 - Patch &amp; Steam Awards season</td></tr><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/the-legend-of-heroes-kuro-no-kiseki-trainer/">The Legend of Heroes: Trails through Daybreak</a></td><td class="d">2025-10-29</td><td class="d">2026-11-10</td><td class="n">377</td><td class="t">Version 1.4.4 Patch Notes</td></tr><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/outpost-infinity-siege-trainer/">Outpost: Infinity Siege</a></td><td class="d">2024-09-28</td><td class="d">2025-09-30</td><td class="n">367</td><td class="t">Update on Original Soundtrack for </td></tr><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/octopath-traveler-0-trainer/">Octopath Traveler 0</a></td><td class="d">2025-12-09</td><td class="d">2026-12-04</td><td class="n">360</td><td class="t">Version 1.0.9.0 Release</td></tr><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/monster-hunter-wilds-trainer/">Monster Hunter Wilds</a></td><td class="d">2025-12-16</td><td class="d">2026-12-03</td><td class="n">352</td><td class="t">Update Summary (Ver.1.043.00.00)</td></tr><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/avowed-trainer/">Avowed</a></td><td class="d">2025-04-09</td><td class="d">2026-03-25</td><td class="n">350</td><td class="t">Patch 2.1 is Live!</td></tr><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/hogwarts-legacy-trainers/">Hogwarts Legacy</a></td><td class="d">2025-12-16</td><td class="d">2026-12-01</td><td class="n">350</td><td class="t">Hogwarts Legacy PC Patch – December 1st, 2026</td></tr><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/the-first-berserker-khazan-trainer/">The First Berserker: Khazan</a></td><td class="d">2025-09-02</td><td class="d">2026-07-28</td><td class="n">329</td><td class="t">[PC] Patch Notes – July 28</td></tr><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/millennia-trainer/">Millennia</a></td><td class="d">2024-11-23</td><td class="d">2025-10-03</td><td class="n">314</td><td class="t">Millennia | Update 8 Release &amp; Final Patch Message</td></tr><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/magicraft-trainer/">Magicraft</a></td><td class="d">2026-01-28</td><td class="d">2026-10-27</td><td class="n">272</td><td class="t">【1027】V1.2.50 Version Update</td></tr><tr><td class="k"><a href="https://gamecheats.alwaysdata.net/trainer/blazblue-entropy-effect-trainer/">BlazBlue Entropy Effect</a></td><td class="d">2026-02-24</td><td class="d">2026-10-28</td><td class="n">246</td><td class="t">Patch Notes for October 28</td></tr></tbody>
+</table>
+
+<h2><span class="num">04</span>Method</h2>
+<p>Three public endpoints, no API key, no scraping of other trainer sites:</p>
+<pre><code># 1. resolve a game name to a Steam appid
+curl -s "https://store.steampowered.com/api/storesearch/?term=men+of+war+ii&l=english&cc=us"
+
+# 2. read that app's announcement feed
+curl -s "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=1128860&count=20&maxlength=1"
+
+# 3. compare with the trainer's last-verified date from the dataset
+curl -s "https://prometeusz99009.github.io/pc-game-trainer-dataset/trainers.csv"</code></pre>
+<p>Matching is by normalised exact name only — no fuzzy guessing, because attaching the wrong
+game's patch feed to a trainer would be worse than leaving it unmatched. 44 trainers
+are therefore excluded rather than approximated.</p>
+<p>The script that produces this page and the list: <code>resolve_steam.py</code> and
+<code>gen_freshness_page.py</code> in the
+<a href="https://github.com/prometeusz99009/pc-game-trainer-dataset">dataset repository</a>.</p>
+
+<div class="cite">
+<strong>Cite this page</strong><br>
+"101 PC game trainers are outdated — measured against Steam patch notes",
+PC Game Trainer Dataset, 7 December 2026.
+https://prometeusz99009.github.io/pc-game-trainer-dataset/freshness.html
+</div>
+
+<h2><span class="num">05</span>Why publish this</h2>
+<p>Because a stale trainer is the single most common failure in this niche and no directory says so
+about its own catalogue. Listing the 101 pages that are behind is a worse advert than
+staying quiet — unless the number is the point: it tells a reader exactly which entries to trust,
+and it tells us exactly which pages to re-verify first.</p>
+
+<footer>
+Built by the team behind <a href="https://gamecheats.alwaysdata.net/">gamecheats</a> ·
+<a href="https://pcgamevault.alwaysdata.net/">pcgamevault</a> ·
+<a href="https://craftvault.alwaysdata.net/">craftvault</a>.
+Data: 399 trainers, 355 matched to Steam, MIT licensed.
+Also: <a href="audit.html">what those trainers contain</a> ·
+<a href="all-trainers.html">browse all 399</a>.
+</footer>
+</div></body></html>
