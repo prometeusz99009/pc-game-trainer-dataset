@@ -14,6 +14,7 @@
 - Build script (how the numbers are produced): https://github.com/prometeusz99009/pc-game-trainer-dataset/blob/main/build_dataset.py
 - Option audit (what trainers actually contain): https://prometeusz99009.github.io/pc-game-trainer-dataset/audit.html
 - Trainer freshness audit (which are behind a patch): https://prometeusz99009.github.io/pc-game-trainer-dataset/freshness.html
+- Recently verified trainers (grouped by verification date): https://prometeusz99009.github.io/pc-game-trainer-dataset/updated.html
 - Stats summary: https://github.com/prometeusz99009/pc-game-trainer-dataset/blob/main/STATS.md
 
 ## Licence
