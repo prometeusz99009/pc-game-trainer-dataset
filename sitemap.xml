@@ -7,4 +7,8 @@
   <url><loc>https://prometeusz99009.github.io/pc-game-trainer-dataset/freshness.html</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
   <url><loc>https://prometeusz99009.github.io/pc-game-trainer-dataset/updated.html</loc><priority>0.9</priority><changefreq>daily</changefreq></url>
   <url><loc>https://prometeusz99009.github.io/pc-game-trainer-dataset/minecraft-versions.html</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://prometeusz99009.github.io/pc-game-trainer-dataset/trainers.json</loc><priority>0.8</priority><changefreq>daily</changefreq></url>
+  <url><loc>https://prometeusz99009.github.io/pc-game-trainer-dataset/freshness.json</loc><priority>0.7</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://prometeusz99009.github.io/pc-game-trainer-dataset/trainers.schema.json</loc><priority>0.4</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://prometeusz99009.github.io/pc-game-trainer-dataset/freshness.schema.json</loc><priority>0.3</priority><changefreq>monthly</changefreq></url>
 </urlset>
