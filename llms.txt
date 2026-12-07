@@ -8,12 +8,15 @@
 ## Data
 
 - CSV (canonical): https://raw.githubusercontent.com/prometeusz99009/pc-game-trainer-dataset/main/trainers.csv
-- Columns: game, options, game_version, last_verified, archive, size, option_list, url, post_id, published
+- JSON (same data, plus days_behind): https://raw.githubusercontent.com/prometeusz99009/pc-game-trainer-dataset/main/trainers.json
+- JSON Schema: https://prometeusz99009.github.io/pc-game-trainer-dataset/trainers.schema.json
+- Columns: game, options, game_version, last_verified, archive, size, option_list, url, post_id, published, steam_appid, last_announcement, announcement_title
 - Rows: 399 games / 10,259 cheat options. Median 23 options per game, mean 25.8, max 81.
 - Browse as a table: https://prometeusz99009.github.io/pc-game-trainer-dataset/all-trainers.html
 - Build script (how the numbers are produced): https://github.com/prometeusz99009/pc-game-trainer-dataset/blob/main/build_dataset.py
 - Option audit (what trainers actually contain): https://prometeusz99009.github.io/pc-game-trainer-dataset/audit.html
 - Trainer freshness audit (which are behind a patch): https://prometeusz99009.github.io/pc-game-trainer-dataset/freshness.html
+- Same 90 rows as JSON, for direct use: https://raw.githubusercontent.com/prometeusz99009/pc-game-trainer-dataset/main/freshness.json
 - Recently verified trainers (grouped by verification date): https://prometeusz99009.github.io/pc-game-trainer-dataset/updated.html
 - Minecraft version audit (114 mod/shader pages target a release older than the current one): https://prometeusz99009.github.io/pc-game-trainer-dataset/minecraft-versions.html
 - Stats summary: https://github.com/prometeusz99009/pc-game-trainer-dataset/blob/main/STATS.md
