@@ -1,0 +1,26 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://prometeusz99009.github.io/pc-game-trainer-dataset/freshness.schema.json",
+ "title": "PC trainers behind a game patch",
+ "description": "The 90 trainers whose page carries a 'behind the game' notice: the game's latest Steam announcement was a patch/hotfix/version note and landed 30+ days after the build the trainer was verified against.",
+ "type": "object",
+ "required": ["meta", "trainers"],
+ "properties": {
+  "meta": {
+   "type": "object",
+   "required": ["generated", "threshold_days", "behind_a_patch"],
+   "properties": {
+    "what": {"type": "string"},
+    "generated": {"type": "string", "format": "date"},
+    "threshold_days": {"type": "integer", "minimum": 1},
+    "rows_considered": {"type": "integer"},
+    "matched_to_steam": {"type": "integer"},
+    "behind_a_patch": {"type": "integer"},
+    "median_days_behind": {"type": "integer"},
+    "source_csv": {"type": "string", "format": "uri"},
+    "method": {"type": "string"}
+   }
+  },
+  "trainers": {"type": "array", "items": {"$ref": "trainers.schema.json#/properties/trainers/items"}}
+ }
+}
