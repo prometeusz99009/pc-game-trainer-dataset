@@ -14,9 +14,14 @@ you have to scrape HTML first. This is that scrape, already done.
 
 | File | What it is |
 |---|---|
-| `trainers.csv` | The dataset — 399 rows, 10 columns |
+| `trainers.csv` | The dataset — 399 rows, 13 columns |
 | `STATS.md` | The summary numbers, regenerated with the data |
 | `build_dataset.py` | The script that produced the CSV from the source pages |
+| `freshness.html` | Which trainers are behind a game patch, measured against Steam announcements |
+| `updated.html` | The same 399 rows grouped by verification date |
+| `minecraft-versions.html` | Minecraft mod/shader pages that list a version older than the current release |
+| `audit.html` | What the 10,259 cheat options actually are, counted |
+| `all-trainers.html` | The whole CSV as a sortable table |
 
 ## Columns
 
@@ -60,6 +65,22 @@ ohk = [r['game'] for r in rows if 'one hit kill' in r['option_list'].lower()]
 mlr --icsv --opprint sort -nr options trainers.csv | head -20
 ```
 
+## Published analyses
+
+The CSV answers "what is in a trainer". These pages answer the questions it raises,
+each from the same data and each stating its method:
+
+- **Freshness** — 355 of 399 games were matched to a Steam app id by exact name, then
+  the page's `last_verified` date compared with that app's latest announcement.
+  **90 trainers are 30+ days behind a patch** (median gap 214 days). Steam's news feed
+  is public, so every row is checkable:
+  <https://prometeusz99009.github.io/pc-game-trainer-dataset/freshness.html>
+- **Minecraft versions** — 386 Minecraft mod, modpack, shader and texture-pack pages
+  were read for the versions they claim and compared with Mojang's release manifest.
+  **114 list a maximum version older than the current release** (26.3); 50 stop at
+  1.20.1 or earlier:
+  <https://prometeusz99009.github.io/pc-game-trainer-dataset/minecraft-versions.html>
+
 ## Accuracy
 
 - `options` and `game_version` are parsed from the summary bar each page renders, so they
@@ -89,7 +110,11 @@ their respective publishers and trainer authors.
 ## Regenerating
 
 ```bash
-python3 build_dataset.py     # rewrites trainers.csv from the live pages
+python3 build_dataset.py              # rewrites trainers.csv from the live pages
+python3 resolve_steam.py 399       # re-resolves app ids + latest announcement
+gen_freshness_page.py              # rewrites freshness.html
+python3 check_mc.py                # Mojang manifest -> mc_versions.json
+python3 scan_mc_pages.py           # rewrites mc_page_map.json
 ```
 
 The script pulls every post through the WordPress REST API, parses the two page shapes the
@@ -102,7 +127,7 @@ Three sites, all public:
 
 | Site | What is there |
 |---|---|
-| [gamecheats.alwaysdata.net](https://gamecheats.alwaysdata.net/) | 410 single-player PC game trainers, with option counts |
+| [gamecheats.alwaysdata.net](https://gamecheats.alwaysdata.net/) | 399 single-player PC game trainers, with option counts |
 | [pcgamevault.alwaysdata.net](https://pcgamevault.alwaysdata.net/) | 100% save-games, FPS boost configs, PC mods |
 | [craftvault.alwaysdata.net](https://craftvault.alwaysdata.net/) | Minecraft mods, modpacks, shaders, texture packs |
 
