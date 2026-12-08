@@ -25,6 +25,9 @@ you have to scrape HTML first. This is that scrape, already done.
 | `audit.html` | What the 10,259 cheat options actually are, counted |
 | `all-trainers.html` | The whole CSV as a sortable table |
 
+No GitHub account needed: the same summary is readable on
+[Google Drive](https://drive.google.com/file/d/1LVUngCvYX25yadvLsDLZNy32IK_YPYeE/view).
+
 ## Columns
 
 | Column | Type | Example |
