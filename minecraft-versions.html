@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>114 Minecraft Mods Still Target Old Versions — Checked Against Mojang's Manifest</title>
-<meta name="description" content="Of the mod, modpack, shader and texture-pack pages in this catalogue, 114 list a maximum Minecraft version older than the current release (26.3). 50 of them max out at 1.20.1 or older. Full breakdown and how to check any pack.">
+<meta name="description" content="Of the mod, modpack, shader and texture-pack pages in this catalogue, 114 list a maximum Minecraft version older than the current release (26.3). 46 of them max out at 1.20.1 or older. Full breakdown and how to check any pack.">
 <link rel="canonical" href="https://prometeusz99009.github.io/pc-game-trainer-dataset/minecraft-versions.html">
 <style>
 :root{--ink:#12141a;--mid:#4a5162;--line:#e3e6ee;--accent:#2c5cff;--warn:#b4471e;--bg:#fbfbfd}
@@ -36,13 +36,13 @@ a{color:var(--accent)}
 <p class="dek">Every mod, modpack, shader and texture pack in this catalogue states which Minecraft
 versions it supports. I compared those statements with Mojang's own version manifest. 114 of them
 list a maximum version older than the current release.</p>
-<p class="meta">Checked 7 Dec 2026 · source: launchermeta.mojang.com manifest · current release 26.3</p>
+<p class="meta">Checked 2026-12-08 &middot; source: launchermeta.mojang.com manifest &middot; current release 26.3</p>
 </header>
 
 <div class="stats">
 <div><b>386</b><span>pages scanned</span></div>
 <div><b>114</b><span>list a stale max version</span></div>
-<div><b>50</b><span>max out at 1.20.1 or older</span></div>
+<div><b>46</b><span>max out at 1.20.1 or older</span></div>
 <div><b>26.3</b><span>current release</span></div>
 </div>
 
@@ -54,25 +54,23 @@ will not load on a current install.</p>
 <p>That is why the version line matters more than the description. Most mod directories bury it.</p>
 
 <h2><span class="num">02</span>The newest version each stale page claims</h2>
-<table>
-<thead><tr><th>Newest version stated on the page</th><th class="n">Pages</th></tr></thead>
-<tbody><tr><td class="k">1.21.1</td><td class="n">39</td></tr><tr><td class="k">1.20.1</td><td class="n">33</td></tr><tr><td class="k">1.21.8</td><td class="n">6</td></tr><tr><td class="k">1.21</td><td class="n">6</td></tr><tr><td class="k">1.21.5</td><td class="n">5</td></tr><tr><td class="k">1.21.4</td><td class="n">5</td></tr><tr><td class="k">1.9.4</td><td class="n">5</td></tr><tr><td class="k">1.12.2</td><td class="n">2</td></tr></tbody>
-</table>
-<p>50 of the 114 (44%) stop at 1.20.1 or earlier — that is several major
-releases behind. The largest single group stops at 1.21.1.</p>
+<table><thead><tr><th>Newest version stated on the page</th><th class="n">Pages</th></tr></thead>
+<tbody><tr><td class="k">1.21.1</td><td class="n">39</td></tr><tr><td class="k">1.20.1</td><td class="n">33</td></tr><tr><td class="k">1.21.8</td><td class="n">6</td></tr><tr><td class="k">1.21</td><td class="n">6</td></tr><tr><td class="k">1.21.5</td><td class="n">5</td></tr><tr><td class="k">1.21.4</td><td class="n">5</td></tr><tr><td class="k">1.9.4</td><td class="n">5</td></tr><tr><td class="k">1.12.2</td><td class="n">2</td></tr><tr><td class="k">1.19.2</td><td class="n">2</td></tr><tr><td class="k">1.21.7</td><td class="n">2</td></tr><tr><td class="k">1.20.2</td><td class="n">2</td></tr><tr><td class="k">1.7.10</td><td class="n">2</td></tr><tr><td class="k">1.20.4</td><td class="n">2</td></tr><tr><td class="k">1.21.6</td><td class="n">1</td></tr><tr><td class="k">1.18.2</td><td class="n">1</td></tr><tr><td class="k">1.19.3</td><td class="n">1</td></tr></tbody></table>
 
 <div class="callout">
-<strong>These pages now say so themselves.</strong> Each of the 114 pages carries a notice above the
-content stating the versions it actually supports and naming the current release, so nobody
-downloads a JAR that the launcher will reject.
+46 of the 114 (40%) stop at 1.20.1 or earlier — that is several major
+releases behind. The largest single group stops at 1.21.1.
 </div>
+
+<p>These pages now say so themselves. Each of the 114 pages carries a notice above the
+content stating the versions it actually supports and naming the current release, so nobody
+downloads a JAR that the launcher will reject.</p>
 
 <h2><span class="num">03</span>Check any pack yourself</h2>
 <p>Two numbers decide whether a pack loads. The pack format your game expects, and the pack format
 the file declares in its <code>pack.mcmeta</code>. A resource pack is a zip; open it and read the
 first field:</p>
 <pre><code>"pack": { "pack_format": 15, "description": "..." }
-
 # and what the current game wants:
 curl -sL https://launchermeta.mojang.com/mc/game/version_manifest_v2.json | \
   python3 -c "import json,sys; print(json.load(sys.stdin)['latest'])"</code></pre>
@@ -83,13 +81,14 @@ curl -sL https://launchermeta.mojang.com/mc/game/version_manifest_v2.json | \
 <code>MC Versions</code> field parsed, and each compared against the set of releases in Mojang's
 manifest. A page counts as stale when none of the versions it lists appears in that set. No
 inference, no guessing from the title.</p>
-<p>Generator: <code>freshness/scan_mc_pages.py</code> in the
-<a href="https://github.com/prometeusz99009/pc-game-trainer-dataset">dataset repository</a>.</p>
+<p>Generator: <code>freshness/gen_mc_page.py</code> in the
+<a href="https://github.com/prometeusz99009/pc-game-trainer-dataset">dataset repository</a>.
+The same 114 pages as a machine-readable map: <code>mc_page_map.json</code>.</p>
 
 <footer>
 From <a href="https://craftvault.alwaysdata.net/">craftvault</a>. Also:
-<a href="freshness.html">PC trainers behind a game patch</a> ·
-<a href="updated.html">recently verified trainers</a> ·
-<a href="audit.html">what trainers contain</a>.
+<a href="https://prometeusz99009.github.io/pc-game-trainer-dataset/freshness.html">PC trainers behind a game patch</a> &middot;
+<a href="https://prometeusz99009.github.io/pc-game-trainer-dataset/updated.html">recently verified trainers</a> &middot;
+<a href="https://prometeusz99009.github.io/pc-game-trainer-dataset/audit.html">what trainers contain</a>.
 </footer>
 </div></body></html>
