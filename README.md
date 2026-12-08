@@ -79,7 +79,7 @@ each from the same data and each stating its method:
   <https://prometeusz99009.github.io/pc-game-trainer-dataset/freshness.html>
 - **Minecraft versions** — 386 Minecraft mod, modpack, shader and texture-pack pages
   were read for the versions they claim and compared with Mojang's release manifest.
-  **114 list a maximum version older than the current release** (26.3); 50 stop at
+  **114 list a maximum version older than the current release** (26.3); 46 stop at
   1.20.1 or earlier:
   <https://prometeusz99009.github.io/pc-game-trainer-dataset/minecraft-versions.html>
 
