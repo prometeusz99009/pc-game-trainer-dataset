@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+title: "PC Game Trainer Dataset"
+message: "If you use this data, please cite it using these fields."
+type: dataset
+authors:
+  - name: "PC Game Trainer Dataset"
+version: "2.0"
+date-released: "2026-12-08"
+url: "https://prometeusz99009.github.io/pc-game-trainer-dataset/"
+repository-code: "https://github.com/prometeusz99009/pc-game-trainer-dataset"
+license: MIT
+keywords:
+  - game trainers
+  - cheat options
+  - PC gaming
+  - open data
+  - dataset
+  - Steam
+abstract: >-
+  399 single-player PC game trainers, one row each: the game, the number of named cheat
+  options it documents, the game build it was verified against, and the date of that
+  verification. 355 rows are matched to a Steam app id by exact name, which makes the
+  last_verified date comparable with the game's own announcement feed; 90 trainers are
+  therefore provably behind a patch or hotfix, a median of 215 days behind.
+preferred-citation:
+  type: dataset
+  title: "PC Game Trainer Dataset v2.0"
+  authors:
+    - name: "PC Game Trainer Dataset"
+  year: 2026
