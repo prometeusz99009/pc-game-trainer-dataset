@@ -19,6 +19,7 @@
 - Same 90 rows as JSON, for direct use: https://raw.githubusercontent.com/prometeusz99009/pc-game-trainer-dataset/main/freshness.json
 - Recently verified trainers (grouped by verification date): https://prometeusz99009.github.io/pc-game-trainer-dataset/updated.html
 - Minecraft version audit (114 mod/shader pages target a release older than the current one): https://prometeusz99009.github.io/pc-game-trainer-dataset/minecraft-versions.html
+- Same summary as a single readable page (no account needed): https://drive.google.com/file/d/1LVUngCvYX25yadvLsDLZNy32IK_YPYeE/view
 - Stats summary: https://github.com/prometeusz99009/pc-game-trainer-dataset/blob/main/STATS.md
 
 ## Licence
