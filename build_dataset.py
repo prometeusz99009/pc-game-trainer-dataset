@@ -72,13 +72,30 @@ def parse(post):
     txt = _html.unescape(text_of(c))
     title = text_of(post['title']['rendered'])
 
+    # Two page shapes exist:
+    #   old: "14 Options · Game Version: v1 · Last Updated: 2026.12.09"
+    #   new: "Current file: last updated 2026.12.09, 0.99MB, built for game version v1.03-v2.5.x+"
+    #       plus "The file carries 46 cheat options"
     opts = re.search(r'\b(\d{1,3})\s*Options\s*·', txt)
+    if not opts:
+        opts = re.search(r'\b(\d{1,3})\s+cheat options\b', txt)
     ver = re.search(r'Game Version:\s*(.+?)\s*·\s*Last Updated', txt)
+    if not ver:
+        ver = re.search(r'built for game version\s+(.+?)\.\s', txt)
     upd = re.search(r'Last Updated:\s*(\d{4}\.\d{2}\.\d{2})', txt)
+    if not upd:
+        upd = re.search(r'last updated\s+(\d{4}\.\d{2}\.\d{2})', txt)
     size = re.search(r'the\s+([\d.]+ ?[KMG]B)\s+file', txt)
+    if not size:
+        size = re.search(r',\s*([\d.]+ ?[KMG]B),', txt)
     fname = re.search(r'file is named\s+([A-Za-z0-9._\-]+\.zip)', txt)
     if not fname:
         fname = re.search(r'\b([A-Za-z0-9][A-Za-z0-9._\-]{3,90}\.zip)\b', txt)
+    if not fname:
+        # New-format pages link to the source rather than naming a local archive.
+        arc = re.search(r'<li><strong>Archive:</strong>\s*([^<]+)</li>', c)
+        if arc:
+            fname = re.search(r'([A-Za-z0-9._\-]+)', arc.group(1))
 
     # Option names. Two page shapes exist:
     #   A) a "Options and What They Do" section listing each cheat as <li>
